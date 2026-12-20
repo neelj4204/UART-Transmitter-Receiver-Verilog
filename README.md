@@ -125,9 +125,8 @@ UART-Transmitter-Receiver-Verilog/
 │   ├── Synthesis_Reports/
 │   ├── Timing_Reports/
 │   ├── UART_Block_Diagram.png
-│   ├── UART_TX_FSM.png
-│   └── UART_RX_FSM.png
-│
+│   ├── UART_FSM_Diagrams.png
+│   
 └── README.md
 ```
 
