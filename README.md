@@ -81,6 +81,8 @@ The UART loopback system was tested with seven different data patterns.
 
 **Simulation Result: 7/7 test patterns passed.**
 
+![UART Loopback Waveform](Documentation/Simulation_Results/uart_loopback_waveform.png)
+
 ## Synthesis and Implementation Results
 
 The following results were obtained from Vivado implementation reports.
