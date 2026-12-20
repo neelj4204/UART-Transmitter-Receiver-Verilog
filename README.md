@@ -29,7 +29,10 @@ The project contains two main modules:
 - **UART Transmitter:** Converts parallel input data into serial data.
 - **UART Receiver:** Receives serial data and converts it into parallel data.
 
-The transmitter output is connected directly to the receiver input for loopback verification.
+The transmitter output is connected directly to the receiver input
+for loopback verification.
+
+![UART Block Diagram](Documentation/UART_Block_Diagram.png)
 
 ## Features
 
